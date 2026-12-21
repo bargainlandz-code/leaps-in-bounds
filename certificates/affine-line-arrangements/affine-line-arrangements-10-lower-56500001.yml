@@ -1,0 +1,22 @@
+constant: affine-line-arrangements-10
+bound: lower
+value: 56500001
+kind: witness
+witness:
+  format: generator
+  file: affine-line-arrangements-10-lower-56500001.py
+  output: lines
+  output_sha256: '68ef7087284da2332c2253ca53943b0392417b236e2fcd5b93b8f0b32c919328'
+submitted_by: bargainlandz-code
+date: 2026-12-21
+notes: >-
+  Badaoui–Vaughan (Sami Hani Badaoui and Sarah Ellen Mary Vaughan),
+  with computational assistance from GPT-6. Reuses the unchanged generator
+  from the independently verified general-position ten-line certificate
+  affine-line-arrangements-general-position-10-lower-56500001 (PR #98).
+  Every arrangement in general position is also an unrestricted affine
+  line arrangement. Following the precedent of PR #503, the same witness
+  stream certifies a conservative lower bound of 56,500,001 distinct
+  unrestricted ten-line arrangements. The stream contains 136,499,992
+  candidate rows, which may contain repeated combinatorial types.
+  This is a certificate extension, not a new enumeration result.
